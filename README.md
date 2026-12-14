@@ -1,6 +1,8 @@
 # Hi, I'm Rex
 
-**Product manager & product designer.** I turn product ideas into running software, and I build it by directing AI agents.
+**AI product manager in Taipei.** Most product work starts with a document. Mine starts with something that works: I build the first working version by directing AI agents, bring it to the team, then write the spec and measure what happens after launch.
+
+**Portfolio:** [shaoyuyen.space](https://shaoyuyen.space) · **LinkedIn:** [shaoyuyen](https://www.linkedin.com/in/shaoyuyen)
 
 ### What I do
 
@@ -19,5 +21,5 @@
 ### Open source
 
 - [**edm-review**](https://github.com/RexYen/edm-review): a Claude Code skill that reviews transactional email HTML in plain language for marketers. It covers Gmail `<style>` stripping, Outlook rendering engines and dark mode.
-- Contributions to [greensock/gsap-skills](https://github.com/greensock/gsap-skills) and a stock-hypothesis-tree skill set.
-
+- A merged fix to [tree-skills](https://github.com/caseyblaze/tree-skills), a skill set for building and tracking stock-hypothesis trees.
+- An open pull request to [greensock/gsap-skills](https://github.com/greensock/gsap-skills/pull/8) that corrects the horizontal-scroll example.
